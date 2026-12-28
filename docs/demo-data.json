@@ -1,0 +1,370 @@
+{
+  "app": "finance-tracker",
+  "version": 2,
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "accounts": [
+    {
+      "id": "demoacc",
+      "name": "Main account",
+      "currency": "USD",
+      "opening": 360000,
+      "openingDate": "2026-12-01",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    }
+  ],
+  "envelopes": [
+    {
+      "id": "d0001",
+      "accountId": "demoacc",
+      "name": "Rent & bills",
+      "color": "#3a6ea5",
+      "target": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "items": [
+        {
+          "id": "d0002",
+          "name": "Rent",
+          "amount": 140000,
+          "due": 1,
+          "start": "2026-12",
+          "end": null
+        },
+        {
+          "id": "d0003",
+          "name": "Electricity",
+          "amount": 8500,
+          "due": 10,
+          "start": "2026-12",
+          "end": null
+        },
+        {
+          "id": "d0004",
+          "name": "Internet",
+          "amount": 6000,
+          "due": 15,
+          "start": "2026-12",
+          "end": null
+        },
+        {
+          "id": "d0005",
+          "name": "Phone plan",
+          "amount": 3500,
+          "due": 30,
+          "start": "2026-12",
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "d0006",
+      "accountId": "demoacc",
+      "name": "Groceries",
+      "color": "#3f8f5a",
+      "target": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "items": []
+    },
+    {
+      "id": "d0007",
+      "accountId": "demoacc",
+      "name": "Transport",
+      "color": "#d9772b",
+      "target": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "items": []
+    },
+    {
+      "id": "d0008",
+      "accountId": "demoacc",
+      "name": "Gym",
+      "color": "#7b5ea7",
+      "target": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "items": [
+        {
+          "id": "d0009",
+          "name": "Gym membership",
+          "amount": 4500,
+          "due": 5,
+          "start": "2026-12",
+          "end": "2027-04"
+        }
+      ]
+    },
+    {
+      "id": "d0010",
+      "accountId": "demoacc",
+      "name": "Savings",
+      "color": "#2a9d8f",
+      "target": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "items": []
+    },
+    {
+      "id": "d0011",
+      "accountId": "demoacc",
+      "name": "Fun",
+      "color": "#c2547a",
+      "target": 0,
+      "archived": false,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "items": []
+    }
+  ],
+  "transactions": [
+    {
+      "type": "move",
+      "date": "2026-12-01",
+      "amount": 160000,
+      "note": "Starting amount",
+      "from": "un:demoacc",
+      "to": "d0001",
+      "createdAt": "2026-12-01T09:01:00.000Z",
+      "id": "d0012"
+    },
+    {
+      "type": "move",
+      "date": "2026-12-01",
+      "amount": 60000,
+      "note": "Starting amount",
+      "from": "un:demoacc",
+      "to": "d0006",
+      "createdAt": "2026-12-01T10:02:00.000Z",
+      "id": "d0013"
+    },
+    {
+      "type": "move",
+      "date": "2026-12-01",
+      "amount": 20000,
+      "note": "Starting amount",
+      "from": "un:demoacc",
+      "to": "d0007",
+      "createdAt": "2026-12-01T11:03:00.000Z",
+      "id": "d0014"
+    },
+    {
+      "type": "move",
+      "date": "2026-12-01",
+      "amount": 22500,
+      "note": "Starting amount",
+      "from": "un:demoacc",
+      "to": "d0008",
+      "createdAt": "2026-12-01T12:04:00.000Z",
+      "id": "d0015"
+    },
+    {
+      "type": "move",
+      "date": "2026-12-01",
+      "amount": 50000,
+      "note": "Starting amount",
+      "from": "un:demoacc",
+      "to": "d0010",
+      "createdAt": "2026-12-01T13:05:00.000Z",
+      "id": "d0016"
+    },
+    {
+      "type": "move",
+      "date": "2026-12-01",
+      "amount": 25000,
+      "note": "Starting amount",
+      "from": "un:demoacc",
+      "to": "d0011",
+      "createdAt": "2026-12-01T14:06:00.000Z",
+      "id": "d0017"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-01",
+      "amount": 140000,
+      "note": "Rent",
+      "party": "Landlord",
+      "account": "demoacc",
+      "place": "d0001",
+      "item": "d0002",
+      "itemMonth": "2026-12",
+      "createdAt": "2026-12-01T15:07:00.000Z",
+      "id": "d0018"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-03",
+      "amount": 9640,
+      "note": "Weekly groceries",
+      "party": "Supermarket",
+      "account": "demoacc",
+      "place": "d0006",
+      "createdAt": "2026-12-03T16:08:00.000Z",
+      "id": "d0019"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-05",
+      "amount": 4500,
+      "note": "Gym membership",
+      "party": "Local gym",
+      "account": "demoacc",
+      "place": "d0008",
+      "item": "d0009",
+      "itemMonth": "2026-12",
+      "createdAt": "2026-12-05T17:09:00.000Z",
+      "id": "d0020"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-08",
+      "amount": 650,
+      "note": "Coffee with Sara",
+      "party": "Café",
+      "account": "demoacc",
+      "place": "d0011",
+      "createdAt": "2026-12-08T08:10:00.000Z",
+      "id": "d0021"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-10",
+      "amount": 8500,
+      "note": "Electricity",
+      "party": "Utility company",
+      "account": "demoacc",
+      "place": "d0001",
+      "item": "d0003",
+      "itemMonth": "2026-12",
+      "createdAt": "2026-12-10T09:11:00.000Z",
+      "id": "d0022"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-12",
+      "amount": 1800,
+      "note": "Ride to the station",
+      "party": "Taxi",
+      "account": "demoacc",
+      "place": "d0007",
+      "createdAt": "2026-12-12T10:12:00.000Z",
+      "id": "d0023"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-14",
+      "amount": 11230,
+      "note": "Weekly groceries",
+      "party": "Supermarket",
+      "account": "demoacc",
+      "place": "d0006",
+      "createdAt": "2026-12-14T11:13:00.000Z",
+      "id": "d0024"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-15",
+      "amount": 6000,
+      "note": "Internet",
+      "party": "Internet provider",
+      "account": "demoacc",
+      "place": "d0001",
+      "item": "d0004",
+      "itemMonth": "2026-12",
+      "createdAt": "2026-12-15T12:14:00.000Z",
+      "id": "d0025"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-17",
+      "amount": 5200,
+      "note": "Gas",
+      "party": "Gas station",
+      "account": "demoacc",
+      "place": "d0007",
+      "createdAt": "2026-12-17T13:15:00.000Z",
+      "id": "d0026"
+    },
+    {
+      "type": "deposit",
+      "date": "2026-12-19",
+      "amount": 200000,
+      "note": "Freelance project",
+      "party": "Client",
+      "account": "demoacc",
+      "splits": [
+        {
+          "env": "d0010",
+          "amount": 75000
+        },
+        {
+          "env": "d0006",
+          "amount": 30000
+        },
+        {
+          "env": "d0011",
+          "amount": 15000
+        }
+      ],
+      "createdAt": "2026-12-19T14:16:00.000Z",
+      "id": "d0027"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-20",
+      "amount": 2400,
+      "note": "Movie night",
+      "party": "Cinema",
+      "account": "demoacc",
+      "place": "d0011",
+      "createdAt": "2026-12-20T15:17:00.000Z",
+      "id": "d0028"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-22",
+      "amount": 8875,
+      "note": "Weekly groceries",
+      "party": "Supermarket",
+      "account": "demoacc",
+      "place": "d0006",
+      "createdAt": "2026-12-22T16:18:00.000Z",
+      "id": "d0029"
+    },
+    {
+      "type": "expense",
+      "date": "2026-12-24",
+      "amount": 4000,
+      "note": "Birthday gift",
+      "party": "Bookstore",
+      "account": "demoacc",
+      "place": "d0011",
+      "createdAt": "2026-12-24T17:19:00.000Z",
+      "id": "d0030"
+    },
+    {
+      "type": "move",
+      "date": "2026-12-26",
+      "amount": 50000,
+      "note": "Rest of the freelance money",
+      "from": "un:demoacc",
+      "to": "d0010",
+      "createdAt": "2026-12-26T08:20:00.000Z",
+      "id": "d0031"
+    }
+  ],
+  "checks": [],
+  "parties": [
+    "Bookstore",
+    "Café",
+    "Cinema",
+    "Client",
+    "Gas station",
+    "Internet provider",
+    "Landlord",
+    "Local gym",
+    "Pharmacy",
+    "Supermarket",
+    "Taxi",
+    "Utility company"
+  ]
+}

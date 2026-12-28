@@ -1,0 +1,6 @@
+# Personal finance data and backups
+oakleaf*.json
+finances*.json
+*.backup.json
+.DS_Store
+Thumbs.db
