@@ -2,7 +2,7 @@
 
 A personal finance tracker: put your money into bins, then log what comes in and goes out of each one. It is a single HTML file with no server, no account and no internet connection.
 
-![OakLeaf showing a month of example transactions sorted into bins](docs/screenshot-top.png)
+![OakLeaf showing a month of example transactions sorted into bins](media/screenshot-top.png)
 
 *The screenshots use made-up example data.*
 
@@ -30,7 +30,7 @@ An HTML file always shows your browser's icon, but you can set a custom one on y
 
 | | |
 |---|---|
-| ![Adding money out, with the amount in a large box](docs/screenshot-money-out.png) | ![Dark mode](docs/screenshot-dark.png) |
+| ![Adding money out, with the amount in a large box](media/screenshot-money-out.png) | ![Dark mode](media/screenshot-dark.png) |
 | Adding money out | Dark mode |
 
 ## Where your data lives
