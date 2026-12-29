@@ -194,17 +194,17 @@ details.more .body{display:flex;flex-direction:column;gap:8px;padding-bottom:12p
  * Amounts are stored as integer cents to avoid rounding errors.
  * ------------------------------------------------------------------ */
 
-/* ---------- customise here ---------- */
+/* ---------- customize here ---------- */
 const APP_NAME = 'OakLeaf';
 const VERSION = '1.0.3';
 const RELEASE_YEAR = 2026;
 const AUTHOR = 'Hiba Assamaouat';
 // Tab icon: leave empty to use the logo, or name a different image file next to this HTML, e.g. 'icon.png'.
 const ICON_FILE = '';
-// The logo at the top and in the tab. A data URI keeps the app a single file;
-// you can also put an image next to this HTML and write its name here, e.g. 'logo.png'.
+// The logo at the top and in the tab: an image file, given by its path from this HTML file.
+// The icons folder has to sit next to OakLeaf.html for it to show.
 const LOGO_SRC = 'icons/app-icon.png';
-// The colour of the buttons and links. Deep teal by default. A matte gold that still reads well
+// The color of the buttons and links. Deep teal by default. A matte gold that still reads well
 // with white text: '#8a6a24'. Pick a dark shade so the white button text stays readable.
 const ACCENT = '#1f6f6b';
 const CURRENCIES = ['MAD','EUR','USD','GBP','AED','SAR','QAR','TND','DZD','EGP','CAD','CHF','TRY','INR','JPY','CNY'];
@@ -259,7 +259,7 @@ const ordinal = n => { const s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n
 document.title = APP_NAME;
 document.documentElement.style.setProperty('--accent', ACCENT);
 $('#favicon').href = ICON_FILE || LOGO_SRC;
-const logoHTML = px => `<img src="${LOGO_SRC}" alt="" width="${px}" height="${px}" style="width:${px}px;height:${px}px;flex:none;display:block">`;
+const logoHTML = px => `<img src="${esc(LOGO_SRC)}" alt="" width="${px}" height="${px}" style="width:${px}px;height:${px}px;flex:none;display:block" onerror="this.style.display='none'">`;
 
 const lsGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
 const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
@@ -931,7 +931,7 @@ function openBin(e) {
     <div><h3 id="dlg-title">${e ? 'Edit bin' : 'New bin'}</h3><p class="hint">${e ? esc(a.name) : `A bin in ${esc(a.name)} for money with one purpose.`}</p></div>
     <label class="field">Name<input name="name" value="${esc(e?.name || '')}" placeholder="Groceries, rent, savings…" autofocus required></label>
     ${e ? '' : `${moneyField('start', 'Put in now (optional)', '', cur)}<p class="hint small" style="margin-top:-8px">Taken from Unsorted, which has ${fmt(un)} ${esc(cur)}. You can also leave it empty and add money later.</p>`}
-    <div class="field">Colour<div class="swatches" role="radiogroup" aria-label="Colour">${COLORS.map(cl => `<label style="background:${cl}"><input type="radio" name="color" value="${cl}" ${cl === color ? 'checked' : ''} aria-label="${cl}"></label>`).join('')}</div></div>
+    <div class="field">Color<div class="swatches" role="radiogroup" aria-label="Color">${COLORS.map(cl => `<label style="background:${cl}"><input type="radio" name="color" value="${cl}" ${cl === color ? 'checked' : ''} aria-label="${cl}"></label>`).join('')}</div></div>
     ${e && binsOf(a.id).length > 1 ? `<label class="field">Position<select name="position">${binsOf(a.id).map((x, i) => `<option value="${i}" ${x.id === e.id ? 'selected' : ''}>${i + 1}${x.id === e.id ? ' (now)' : ` · ${i < binsOf(a.id).indexOf(e) ? 'before' : 'after'} ${esc(x.name)}`}</option>`).join('')}</select></label>
       <p class="hint small" style="margin-top:-8px">You can also drag the tiles to change the order.</p>` : ''}
     <details class="more" ${e?.items?.length ? 'open' : ''}>

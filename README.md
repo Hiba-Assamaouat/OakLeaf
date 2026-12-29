@@ -2,7 +2,7 @@
 
 A personal finance tracker: put your money into bins, then log what comes in and goes out of each one. It is a single HTML file with no server, no account and no internet connection.
 
-![OakLeaf showing a month of example transactions sorted into bins](media/screenshot-top.png)
+![OakLeaf showing a month of example transactions sorted into bins](docs/screenshot-top.png)
 
 *The screenshots use made-up example data.*
 
@@ -30,7 +30,7 @@ An HTML file always shows your browser's icon, but you can set a custom one on y
 
 | | |
 |---|---|
-| ![Adding money out, with the amount in a large box](media/screenshot-money-out.png) | ![Dark mode](media/screenshot-dark.png) |
+| ![Adding money out, with the amount in a large box](docs/screenshot-money-out.png) | ![Dark mode](docs/screenshot-dark.png) |
 | Adding money out | Dark mode |
 
 ## Where your data lives
@@ -48,14 +48,14 @@ Copy or clone this folder, open the HTML file and choose **Open data file…** f
 
 `.gitignore` excludes `oakleaf*.json` and `finances*.json`, so your data file and backups stay out of the repository if they're in this folder. It's safest to keep the data file outside the project folder altogether, especially if the repository is public.
 
-## Customising
+## Customizing
 
-The top of the script in `OakLeaf.html` has a short "customise here" block:
+The top of the script in `OakLeaf.html` has a short "customize here" block:
 
 - `APP_NAME`, `VERSION`, `RELEASE_YEAR`, `AUTHOR`: shown in the sidebar, the tab title and the footer.
-- `LOGO_SRC`: the logo in the sidebar and on the start screen, also used as the tab icon. It's stored inside the file as image data so the app stays a single file. To swap it, put an image such as `logo.png` next to the HTML and write `'logo.png'` here.
+- `LOGO_SRC`: the logo at the top and on the start screen, also used as the tab icon. It points to `icons/app-icon.png`, so keep the `icons` folder next to `OakLeaf.html`. To use another image, put it in the folder and change the path here. If the image can't be found, the app simply shows no logo.
 - `ICON_FILE`: to use your own tab icon instead, put an image such as `icon.png` next to the HTML file and write its name here.
-- `ACCENT`: the colour of the buttons and links, deep teal by default. The comment next to it gives a matte gold. Pick a dark shade so the white text on the buttons stays readable.
+- `ACCENT`: the color of the buttons and links, deep teal by default. The comment next to it gives a matte gold. Pick a dark shade so the white text on the buttons stays readable.
 - `CURRENCIES`: the list offered in the currency menu. "Other…" accepts any code or symbol.
 
 The currency can also be changed in the app, under **Settings**. That only changes the label next to amounts and doesn't convert anything.
